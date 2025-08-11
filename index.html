@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: white;
+    }
+
+    header {
+      background: url('https://png.pngtree.com/thumb_back/fh260/background/20240328/pngtree-healthy-thai-food-recipes-concept-image_15645273.jpg')no-repeat center center/cover;
+      padding: 100px 20px;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      text-align: right;
+    }
+
+     p {
+      font-size: 20px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      text-align: center;
+      color:lightseagreen;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px 20px;
+      gap: 20px;
+      size:3px;
+    }
+
+    .card {
+      background-color: white;
+      width: 300px;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+    }
+
+    .card h3 {
+      color: black;
+      margin: 15px 0 10px;
+      
+    }
+    footer {
+      background-color: green;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+  
+  input[type="text"] {
+    padding: 8px;
+    width: 250px;
+    border: 1px solid white;
+    border-radius: 4px;
+    text-align: left;
+  }
+
+  button {
+    padding: 8px 12px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    
+  }
+  form{
+      text-align: right;
+  }
+  .product{
+    margin-bottom:20px;
+    border: 1px solid ;
+    padding: 10px;
+    width:200px;
+  }
+   .cart img{
+    margin-top:30px;
+    border-top:2px solid ;
+    padding-top:10px;
+
+   }
+     </style>
+</head>
+<body>
+  <html>
+    <header>
+  <title>search</title>
+</head>
+<body>
+   <h1>Welcome to My Restaurant</h1>
+
+
+  <form action="/search" method="get">
+    <input type="text" name="query" placeholder="Search here..."> 
+    <button type="search">search</button>
+  </form>
+
+
+</body>
+</html>
+     </header>
+  
+  <section class="features">
+    
+    <div class="card">
+      <img src = "dosa.png" alt="Dosa" />
+      <h3>DOSA</h3>
+      <p>A crispy, golden South Indian crepe made from fermented rice and lentil batter, bursting with flavor and tradition.</p>
+      <h5>Price:$200</h5>
+      <button class="btn" onclick="addtocart('DOSA',200)">Add To Cart</button>
+    </div>
+    
+
+    <div class="card">
+      <img src="meal.png" alt="Veg Meals" />
+      <h3>VEG MEALS</h3>
+      <p>A wholesome South Indian platter featuring rice, sambar, curries, and sides, offering.</p>
+      <h5>Price:$300</h5>
+      <button class="btn" onclick="addtocart('VEG MEALS',300)">Add To Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="idly.png" alt="Idly" />
+      <h3>IDLY</h3>
+      <p>Soft, fluffy steamed rice cakes, Idlis are a light and healthy South Indian breakfast staple served with chutney and sambar.</p>
+      <h5>Price:$150</h5>
+      <button class="btn" onclick="addtocart('IDLY',150)">Add To Cart</button>
+    </div>
+    <div class="cart">
+      <img src="cart.png" style="width:50px;height:auto;">
+      <h3>Cart</h3>
+      <ul id="cartItems"></ul>
+    </div>
+    <script>
+     function addtocart(item,price){
+      const cartList=document.getElementById('cartItems');
+      const listItem=document.createElement('li');
+      listItem.textContent=item+'-$'+price;
+      cartList.appendChild(listItem);
+      }
+      </script>
+  </section>
+
+  <footer>
+    &copy; 2025 My Restaurant. All rights reserved.
+  </footer>
+</body>
+</html>
